@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Plan de Área Física - 2026</title>
+    <style>
+        body {
+            font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+            margin: 30px auto;
+            width: 90%;
+            max-width: 1280px;
+            background: #fff;
+            color: #1e2a3a;
+        }
+
+        /* Contenedor principal del membrete con flex para alinear imagen y texto */
+        .membrete-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 25px;
+            border-bottom: 3px solid #0b3b5f;
+            padding-bottom: 15px;
+        }
+
+        /* Espacio para la imagen del escudo (lado izquierdo) */
+        .escudo {
+            flex-shrink: 0;
+            width: 100px;
+            height: 100px;
+            background-color: #f0f7fc;
+            border: 1px dashed #2c7da0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            color: #2c7da0;
+            text-align: center;
+            border-radius: 8px;
+        }
+        /* Puedes reemplazar el contenido de fondo por una imagen real:
+           .escudo img { width: 100%; height: auto; display: block; } */
+
+        /* Texto del membrete (centrado y con interlineado reducido) */
+        .membrete-texto {
+            flex: 1;
+            text-align: center;
+        }
+
+        /* Estilo para reducir el interlineado en todas las líneas del colegio */
+        .membrete-texto h2,
+        .membrete-texto h3,
+        .membrete-texto h4,
+        .membrete-texto h5,
+        .membrete-texto p {
+            margin: 2px 0;
+            line-height: 1.2;
+        }
+
+        .membrete-texto h2 {
+            color: #0b3b5f;
+            margin: 5px 0;
+        }
+
+        .membrete-texto h3 {
+            font-weight: normal;
+            color: #2c7da0;
+            margin: 2px 0;
+        }
+
+        .membrete-texto h4, .membrete-texto h5 {
+            font-weight: normal;
+            color: #1e4663;
+            margin: 2px 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: #0b3b5f;
+            margin-top: 10px;
+            font-size: 1.8em;
+        }
+
+        h2 {
+            color: #0b3b5f;
+            border-left: 6px solid #2c7da0;
+            padding-left: 15px;
+            margin-top: 35px;
+            background-color: #eef4fa;
+            line-height: 1.3;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            border: 1px solid #9aaebf;
+            padding: 10px 8px;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #d9e6f2;
+            font-weight: 700;
+            text-align: center;
+            color: #0b3b5f;
+        }
+
+        .periodo-header {
+            background-color: #eef4fa;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 12px;
+            margin-top: 40px;
+            border-top: 1px solid #ccc;
+            padding-top: 15px;
+            color: #2c3e50;
+        }
+
+        @media print {
+            body {
+                margin: 0;
+                width: 100%;
+            }
+            table {
+                page-break-inside: avoid;
+            }
+            .escudo {
+                border: 1px solid #ccc;
+                background-color: #fff;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Membrete con imagen a la izquierda y texto con interlineado reducido -->
+<div class="membrete-container">
+    <!-- Espacio para el escudo: puedes insertar una imagen real reemplazando el contenido -->
+    <div class="escudo">
+        <!-- Aquí va la imagen del escudo. Ejemplo descomentando la línea siguiente:
+        <img src="ruta_del_escudo.png" alt="Escudo del colegio">
+        -->
+        <span> <img src="escudo.png"></span>
+    </div>
+    <div class="membrete-texto">
+        <h2>COLEGIO COOSERVICIOS DAGOBERTO JIMÉNEZ JIMÉNEZ</h2>
+        <h4>Creado mediante Resolución N° 00014 – enero 16 de 1987</h4>
+        <h5>Resolución N° 0186 – febrero 22 de 2013 Autorizado para otorgar el título de Técnico Laboral en Operaciones Comerciales y Financieras emanada de la secretaria de educación municipal de Tunja.</h5>
+        <h3>Formando lideres emprendedores</h3>
+    </div>
+</div>
+
+<h1>PLAN DE ÁREA FÍSICA - 2026</h1>
+<p style="text-align:center; font-style:italic;">Estructura curricular secuencial grados 6° a 11° – Articulación con Estándares Básicos de Competencias y DBA (Derechos Básicos de Aprendizaje)</p>
+
+<!-- ========================= GRADO SEXTO ========================= -->
+<h2>GRADO SEXTO – INTRODUCCIÓN A LA FÍSICA: MEDICIÓN, MATERIA Y FUERZAS</h2>
+
+<!-- Periodo 1 -->
+<table>
+    <tr><th colspan="4">PERIODO 1</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Mediciones físicas:</strong> Magnitudes fundamentales y derivadas. Sistema Internacional de Unidades (SI). Masa, longitud, tiempo. Instrumentos de medida. Errores en la medición. Históricamente sistemas de unidades. Patrones de medición. Tipos de medidas. Instrumentos de medida. Taller de aplicación. Proyecto plan escolar para gestión de riesgo. Las virtudes cardinales: justicia, prudencia, fortaleza y templanza. Prevención del acoso escolar. Cátedra de Tunja. </td>
+        <td>• Identifica los sistemas de unidades y magnitudes físicas en contextos cotidianos. (plan lector)<br>• Utiliza instrumentos de medida para determinar masa, longitud y volumen.<br>• Convierte unidades del SI a otros sistemas (múltiplos y submúltiplos).<br>• Conocer los derechos de ser un ciudadano colombiano.<br>• Adquirir habilidades y conocimientos suficientes acerca de los cuales fundamenta la pericia para caminar, ser pasajero o conducir un vehículo.<br>• Relatar la fundación Hispánica de Tunja.</td>
+        <td>• Aplica los sistemas de unidades a problemas cotidianos. (plan lector)<br>• Relaciona magnitudes físicas con los sistemas de unidades.<br>• Aplica talleres prácticos sobre el plan de emergencia.<br>• Reflexiona sobre los casos donde hay perdón, reparación y sometimiento a la justicia.<br>• Conoce la importancia de las virtudes humanas.<br>• Opto por movilizarme en medios alternativos y masivos de transporte para proteger el medio ambiente y dinamizar el tráfico.<br>• Identifico aspectos de comportamiento y seguridad para tener en cuenta al utilizar servicio público de transporte.<br>• Clasifica datos importantes de la fundación Hispánica de Tunja.</td>
+        <td>• Consultarán contenidos relacionados con el tema en curso.<br>• Elaborarán talleres individuales y grupales.<br>• Realizarán evaluaciones escritas de desempeño.<br>• <strong>Interpretativa:</strong> Comprende conceptos de medición y sistema de unidades.<br>• <strong>Argumentativa:</strong> Justifica la elección del instrumento adecuado para cada medición.<br>• <strong>Propositiva:</strong> Diseña un protocolo para medir el volumen de objetos irregulares.</td>
+    </tr>
+</table>
+
+<!-- Periodo 2 -->
+<table>
+    <tr><th colspan="4">PERIODO 2</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Materia y propiedades:</strong> Estados de agregación (sólido, líquido, gas). Densidad, masa y peso. Relación masa-peso con gravedad. Mezclas homogéneas y heterogéneas. Técnicas de separación. Sistema internacional de unidades. Conversión de unidades, notación científica, operaciones con notación científica. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Concepto de proceso educativo, la ciudadanía, la solución de conflictos y la convivencia. Cátedra de Tunja.</td>
+        <td>• Relaciona masa, peso y densidad con la aceleración de la gravedad en diferentes lugares.<br>• Clasifica materiales según estado físico y propiedades observables.<br>• Diseña experimentos para separar mezclas sencillas.<br>• Relacionar patrones de medida. (plan lector)<br>• Diferenciar los sistemas de unidades y realizar conversiones.<br>• Desarrollar talleres del plan de emergencias.<br>• Conocer la importancia de las relaciones humanas para el progreso.<br>• Asume riesgos en la movilidad a partir de valorar la tolerancia al mismo y la capacidad de afrontarlo.<br>• Comprende las condiciones de organización del espacio público para su aprovechamiento.<br>• Describir cómo se dio el encuentro entre los españoles y los nativos de la región.</td>
+        <td>• Calcula densidad a partir de masa y volumen.<br>• Explica por qué el peso varía en distintos planetas pero la masa permanece constante.<br>• Aplica filtración, decantación o evaporación para separar mezclas.<br>• Resuelve problemas relacionados con el tema. (plan lector)<br>• Relaciona los diferentes tipos de medidas.<br>• Desarrolla talleres del plan de emergencias.<br>• Identifica los derechos humanos y deberes del ciudadano.<br>• Distingue los mecanismos de solución de conflictos.<br>• Reconozco normas de seguridad para utilizar el transporte público y evitar lesiones graves.<br>• Identifico qué características tiene la distribución del espacio público y las redes viales en mi barrio vereda o entorno escolar.<br>• Utilizo adecuadamente el mobiliario dispuesto para la prestación de servicio público de transporte.<br>• Identifica los cambios de la cultura luego del encuentro de los españoles con los nativos de la región.</td>
+        <td>• Consultarán contenidos relacionados.<br>• Elaborarán talleres individuales y de laboratorio.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Analiza tablas de densidad y predice flotabilidad.<br>• <strong>Argumentativa:</strong> Sustenta la diferencia entre masa y peso usando ejemplos del sistema solar.<br>• <strong>Propositiva:</strong> Propone un método para separar una mezcla compleja (agua, aceite, arena).</td>
+    </tr>
+</tr>
+
+<!-- Periodo 3 -->
+<table>
+    <tr><th colspan="4">PERIODO 3</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Electricidad básica:</strong> Carga eléctrica (atracción y repulsión). Circuito eléctrico simple (pila, cables, bombilla). Conductores y aislantes. Efectos de la corriente (luz, calor). Magnitudes escalares y vectoriales, vectores, campo eléctrico y fuerza eléctrica. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Concepto de paz, mi país Colombia, su organización y sus habitantes. Plan vial. Cátedra de Tunja.</td>
+        <td>• Experimenta la electrización por frotamiento y contacto.<br>• Construye un circuito básico que funcione correctamente.<br>• Clasifica materiales como conductores o aislantes.<br>• Identificar qué es la carga eléctrica. (plan lector)<br>• Diferenciar conceptos de carga, campo y fuerza eléctrica.<br>• Minimizar los riesgos en la institución educativa.<br>• Comprender la organización de mi país y la importancia de la paz como medio que proporciona progreso en las regiones.<br>• Promueve el respeto de las normas y a la autoridad que regulan la convivencia pacífica en el tránsito.<br>• Reconocer cuales fueron los principales títulos otorgados a Tunja.</td>
+        <td>• Predice si dos cuerpos se atraen o repelen según su carga.<br>• Identifica fallas en un circuito y las soluciona.<br>• Explica por qué los cables tienen cubierta plástica y alma metálica.<br>• Analiza y comprende los conceptos de campo y fuerza eléctrica. (plan lector)<br>• Explica los conceptos carga, campo y fuerza eléctrica en situaciones de la vida cotidiana.<br>• Identifica los riesgos en la institución educativa y plantea posibles soluciones.<br>• Comprende la importancia del respeto y la aplicación de las normas como aporte a la construcción de la paz.<br>• Reconozco la importancia que tienen las autoridades y organismos de tránsito en el desarrollo de normas para la movilidad segura.<br>• Decido responsablemente frente a mi propio cuidado y el cuidado de los demás mientras tránsito por el espacio público.<br>• Explica cómo fueron otorgados los principales títulos de Tunja.</td>
+        <td>• Consultarán contenidos, elaborarán talleres, evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Reconoce los símbolos eléctricos y esquemas de circuitos.<br>• <strong>Argumentativa:</strong> Justifica la importancia de los aislantes para la seguridad.<br>• <strong>Propositiva:</strong> Construye un circuito que encienda dos bombillos controlados por un interruptor.</td>
+    </tr>
+</table>
+
+<!-- Periodo 4 -->
+<table>
+    <tr><th colspan="4">PERIODO 4</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Máquinas y mecanismos:</strong> Máquinas simples, palancas, poleas. Igualdades y ecuaciones: variables, constantes, ecuaciones de primer grado, despeje de ecuaciones. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Concepto de paz, mi país Colombia, su organización y sus habitantes. Plan vial. Cátedra de Tunja.</td>
+        <td>• Identifica qué son las máquinas y mecanismos. (plan lector)<br>• Diferenciar conceptos de fuerza, resistencia y apoyo.<br>• Analizar los errores en la medición obtenidos con los instrumentos de medida.<br>• Aplicar estrategias de conversión en los diferentes sistemas de medidas.<br>• Explicar el concepto de fuerza relacionándola con el concepto de materia desde el punto de vista físico.<br>• Minimizar los riesgos en la institución educativa.<br>• Comprender la organización de mi país y la importancia de la paz.<br>• Promueve el respeto de las normas y a la autoridad que regulan la convivencia pacífica en el tránsito.<br>• Identificar las características de la Tunja hispánica.</td>
+        <td>• Analiza y comprende los diferentes tipos de máquinas simples. (plan lector)<br>• Explica los conceptos de fuerza, resistencia y apoyo.<br>• Identifica los riesgos en la institución educativa y plantea posibles soluciones.<br>• Comprende la importancia del respeto y la aplicación de las normas como aporte a la construcción de la paz.<br>• Reconozco la importancia que tienen las autoridades y organismos de tránsito en el desarrollo de normas para la movilidad segura.<br>• Decido responsablemente frente a mi propio cuidado y el cuidado de los demás mientras tránsito por el espacio público.<br>• Ilustra las principales características de la Tunja Hispánica.</td>
+        <td>• Consultarán contenidos, elaborarán talleres, evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Interpreta diagramas de fuerzas en máquinas simples.<br>• <strong>Argumentativa:</strong> Explica la ventaja mecánica de palancas y poleas.<br>• <strong>Propositiva:</strong> Construye un prototipo de máquina simple para levantar una carga.</td>
+    </tr>
+</table>
+
+
+<!-- ========================= GRADO SÉPTIMO ========================= -->
+<h2>GRADO SÉPTIMO – ONDAS, SONIDO Y CINEMÁTICA BÁSICA</h2>
+
+<!-- Periodo 1 -->
+<table>
+    <tr><th colspan="4">PERIODO 1</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Ondas:</strong> Conceptos preliminares. Partes de una onda. Propiedades de las ondas. Movimiento ondulatorio. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Concepto de paz, mi país Colombia, su organización y sus habitantes. Plan vial. Cátedra de Tunja.</td>
+        <td>• Describir el movimiento ondulatorio. (plan lector)<br>• Analizar y clasificar los diferentes fenómenos ondulatorios.<br>• Minimizar los riesgos en la institución educativa.<br>• Comprender la organización de mi país y la importancia de la paz como medio que proporciona progreso en las regiones.<br>• Promueve el respeto de las normas y a la autoridad que regulan la convivencia pacífica en el tránsito.<br>• Identificar las principales características urbanísticas de Tunja.</td>
+        <td>• Planteamiento de fenómenos ondulatorios. (Plan lector)<br>• Comprende y resuelve problemas.<br>• Identifica los riesgos en la institución educativa.<br>• Conoce el concepto de paz.<br>• Comprende sobre el respeto de las normas.<br>• Reconozco la importancia que tienen las autoridades y organismos de tránsito en el desarrollo de normas para la movilidad segura.<br>• Decide responsablemente frente al propio cuidado y el cuidado de los demás mientras tránsito por el espacio público.<br>• Describe las principales características urbanísticas de Tunja.</td>
+        <td>• Consultarán contenidos relacionados.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Interpreta gráficas de ondas y extrae parámetros.<br>• <strong>Argumentativa:</strong> Explica por qué el sonido no se propaga en el vacío.<br>• <strong>Propositiva:</strong> Construye un modelo de onda longitudinal con slinky.</td>
+    </tr>
+</table>
+
+<!-- Periodo 2 -->
+<table>
+    <tr><th colspan="4">PERIODO 2</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Sonido:</strong> Conceptos preliminares. Propagación del sonido en diferentes medios. Aplicación de las ondas sonoras. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Valor de la paz, concepto de valores humanos, cultura de la paz y la educación para la paz. Plan vial. Cátedra de Tunja.</td>
+        <td>• Identificar los elementos del sonido. (plan lector)<br>• Reconocer el medio en el que el sonido viaja más rápido.<br>• Reconocer los conceptos previos de los comités de emergencia.<br>• Conocer la importancia de un gran ser humano admirable que trabaja por el bienestar de todos.<br>• Como actor del tránsito se responsabiliza del respeto y promoción del ejercicio libre y seguro de la movilidad de los otros actores.<br>• Detallar las características de los asentamientos de los vecinos o principales casas de los españoles.</td>
+        <td>• Comprende y analiza fenómenos del sonido. (plan lector)<br>• Resuelve y plantea problemas relacionados.<br>• Reconoce los conceptos previos de los comités de emergencia.<br>• Identifica la importancia de los valores humanos.<br>• Describe como la persona aplica los derechos y deberes para convivir en paz.<br>• Actuó de manera asertiva ante situaciones conflictivas en el tránsito.<br>• Reconozco que las actitudes egoístas y hábitos inadecuados tienen consecuencias negativas en la movilidad.<br>• Compara las características de las principales casas de los españoles con la arquitectura actual.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Analiza tablas de velocidad del sonido.<br>• <strong>Argumentativa:</strong> Justifica la importancia del tímpano y la audición.<br>• <strong>Propositiva:</strong> Diseña un dispositivo para reducir la contaminación auditiva en el aula.</td>
+    </tr>
+</tr>
+
+<!-- Periodo 3 -->
+<table>
+    <tr><th colspan="4">PERIODO 3</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Movimiento rectilíneo uniforme (MRU):</strong> Tipos de movimiento. Desplazamiento, trayectoria, velocidad y análisis de gráficas. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Concepto de paz, mi país Colombia, su organización y sus habitantes. Plan vial. Cátedra de Tunja.</td>
+        <td>• Identificar qué son los parámetros de referencia. (plan lector)<br>• Diferenciar conceptos de desplazamiento, velocidad y trayectoria.<br>• Minimizar los riesgos en la institución educativa.<br>• Comprender la organización de mi país y la importancia de la paz.<br>• Promueve el respeto de las normas y a la autoridad que regulan la convivencia pacífica en el tránsito.<br>• Comparar el trazado urbano actual con el de la época Hispánica.</td>
+        <td>• Analiza y comprende los diferentes tipos de movimiento. (plan lector)<br>• Explica los conceptos de desplazamiento, velocidad y trayectoria a través de gráficas.<br>• Identifica los riesgos en la institución educativa y plantea posibles soluciones.<br>• Comprende la importancia del respeto y la aplicación de las normas como aporte a la construcción de la paz.<br>• Reconozco la importancia que tienen las autoridades y organismos de tránsito en el desarrollo de normas para la movilidad segura.<br>• Decido responsablemente frente a mi propio cuidado y el cuidado de los demás mientras tránsito por el espacio público.<br>• Identifica características del trazado actual con el de la época Hispánica.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Lee e interpreta gráficas de movimiento.<br>• <strong>Argumentativa:</strong> Argumenta la importancia de los marcos de referencia.<br>• <strong>Propositiva:</strong> Simula una carrera entre dos objetos y calcula punto de encuentro.</td>
+    </tr>
+</table>
+
+<!-- Periodo 4 -->
+<table>
+    <tr><th colspan="4">PERIODO 4</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Movimiento uniformemente acelerado (MUA) y caída libre:</strong> Movimiento rectilíneo uniforme y uniformemente acelerado. Igualdades y ecuaciones: variables, constantes, ecuaciones de primer y segundo grado, despeje de ecuaciones. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Concepto de paz, mi país Colombia, su organización y sus habitantes. Plan vial. Cátedra de Tunja.</td>
+        <td>• Identificar la diferencia entre movimiento rectilíneo uniforme y uniformemente acelerado. (plan lector)<br>• Diferenciar conceptos de desplazamiento, velocidad y trayectoria.<br>• Identificar diferencias entre onda mecánica y electromagnética a partir de sus propiedades y características.<br>• Interpretar gráficos de cinemática.<br>• Demostrar por qué los objetos caen.<br>• Minimizar los riesgos en la institución educativa.<br>• Comprender la organización de mi país y la importancia de la paz.<br>• Promueve el respeto de las normas y a la autoridad que regulan la convivencia pacífica en el tránsito.</td>
+        <td>• Analiza y comprende los diferentes tipos de movimiento. (plan lector)<br>• Explica los conceptos de desplazamiento, velocidad y trayectoria a través de graficas.<br>• Identifica los riesgos en la institución educativa y plantea posibles soluciones.<br>• Comprende la importancia del respeto y la aplicación de las normas como aporte a la construcción de la paz.<br>• Reconozco la importancia que tienen las autoridades y organismos de tránsito en el desarrollo de normas para la movilidad segura.<br>• Decido responsablemente frente a mi propio cuidado y el cuidado de los demás mientras tránsito por el espacio público.<br>• Compara las calles de Tunja con las leyendas de la ciudad.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Deduce ecuaciones de movimiento a partir de datos.<br>• <strong>Argumentativa:</strong> Explica por qué todos los cuerpos caen con la misma aceleración (sin rozamiento).<br>• <strong>Propositiva:</strong> Propone un experimento para medir g usando un péndulo o caída libre.</td>
+    </tr>
+</table>
+
+
+<!-- ========================= GRADO OCTAVO ========================= -->
+<h2>GRADO OCTAVO – HIDROSTÁTICA, TEMPERATURA Y TERMODINÁMICA BÁSICA</h2>
+
+<!-- Periodo 1 -->
+<table>
+    <tr><th colspan="4">PERIODO 1</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Hidrostática:</strong> Fluidos en reposo. Principio de Pascal. Principio de Arquímedes. Igualdades y ecuaciones: variables, constantes, ecuaciones de primer y segundo grado, despeje de ecuaciones. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Constitución política, políticas de inclusión, diferencias pluriétnicas y multiculturales, derechos humanos. Plan vial. Cátedra de Tunja.</td>
+        <td>• Identificar la densidad de un objeto a partir de experimentos.<br>• Relacionar medidas y comprobar los errores. (plan lector)<br>• Reconocer y manejar instrumentos de medida.<br>• Reconocer los conceptos previos de los comités de emergencia.<br>• Reconocer la importancia de respetar la diversidad cultural, identificándose como seres emprendedores y líderes.<br>• Como actor de transito se responsabiliza del respeto y promoción del ejercicio libre y seguro de la movilidad de los otros actores.<br>• Detallar las cualidades de la construcción de la Tunja Colonial.</td>
+        <td>• Soluciona y plantea problemas.<br>• Interpreta y analiza errores en la medición de la densidad. (plan lector)<br>• Reconoce y maneja el principio de Pascal.<br>• Reconoce los conceptos previos de los comités de emergencia.<br>• Reconoce la importancia de la constitución política, políticas de inclusión.<br>• Opina sobre la importancia de los derechos humanos y la equidad de género.<br>• Promueve la definición de normas sociales para la movilidad e integración modal.<br>• Determina los cambios de la Ciudad de Tunja de lo hispánico a lo colonial.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Interpreta diagramas de fuerzas en cuerpos sumergidos.<br>• <strong>Argumentativa:</strong> Justifica por qué un barco de acero flota.<br>• <strong>Propositiva:</strong> Diseña un objeto que flote en agua pero se hunda en aceite.</td>
+    </tr>
+</table>
+
+<!-- Periodo 2 -->
+<table>
+    <tr><th colspan="4">PERIODO 2</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Temperatura y calor:</strong> Temperatura, ley cero de la termodinámica, dilatación. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Constitución política, políticas de inclusión, diferencias pluriétnicas y multiculturales, derechos humanos. Plan vial. Cátedra de Tunja.</td>
+        <td>• Identificar la diferencia entre temperatura y el calor.<br>• Identificar el termómetro como instrumento de medida a través del tiempo (plan lector)<br>• Reconocer y manejar instrumentos de medida.<br>• Reconocer los conceptos previos de los comités de emergencia.<br>• Reconocer la importancia de respetar la diversidad cultural.<br>• Como actor de transito se responsabiliza del respeto y promoción del ejercicio libre y seguro de la movilidad de los otros actores.<br>• Describir los símbolos de Tunja dentro de la institución.</td>
+        <td>• Soluciona y plantea problemas.<br>• Identifica y explica de forma matemática la expansión de los sólidos a altas temperaturas. (plan lector)<br>• Reconoce y maneja el calor específico de las sustancias.<br>• Reconoce los conceptos previos de los comités de emergencia.<br>• Reconoce la importancia de la constitución política, políticas de inclusión.<br>• Opina sobre la importancia de los derechos humanos y la equidad de género.<br>• Promueve la definición de normas sociales para la movilidad e integración modal.<br>• Emplea los símbolos de Tunja dentro del contexto académico.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Analiza curvas de calentamiento.<br>• <strong>Argumentativa:</strong> Explica la utilidad de los termómetros.<br>• <strong>Propositiva:</strong> Construye un termómetro casero con líquido y tubo capilar.</td>
+    </tr>
+</tr>
+
+<!-- Periodo 3 -->
+<table>
+    <tr><th colspan="4">PERIODO 3</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Termodinámica (primera ley):</strong> Conceptos preliminares. Energía interna, trabajo, primera ley de la termodinámica, procesos isotérmicos. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Valor de la paz, concepto de valores humanos, cultura de la paz y la educación para la paz. Plan vial. Cátedra de Tunja.</td>
+        <td>• Identificar qué es la energía interna de un sistema. (plan lector)<br>• Reconocer los diferentes tipos de sistemas termodinámicos.<br>• Reconocer los conceptos previos de los comités de emergencia.<br>• Conocer la importancia de un gran ser humano admirable que trabaja por el bienestar de todos.<br>• Como actor del tránsito se responsabiliza del respeto y promoción del ejercicio libre y seguro de la movilidad de los otros actores.<br>• Explicar cómo fue el proceso de declaración de independencia de la ciudad de Tunja.</td>
+        <td>• Comprende y analiza la primera ley de la termodinámica. (plan lector)<br>• Resuelve y plantea problemas relacionados.<br>• Reconoce los conceptos previos de los comités de emergencia.<br>• Identifica la importancia de los valores humanos.<br>• Describe como la persona aplica los derechos y deberes para convivir en paz.<br>• Actuó de manera asertiva ante situaciones conflictivas en el tránsito.<br>• Reconozco que las actitudes egoístas y hábitos inadecuados tienen consecuencias negativas en la movilidad.<br>• Compara el proceso de declaración de independencia de la ciudad de Tunja con el de la nación.</td>
+        
+</table>
+<tr>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Lee tablas de calor latente y sensible.<br>• <strong>Argumentativa:</strong> Sustenta por qué la temperatura no cambia durante la fusión.<br>• <strong>Propositiva:</strong> Propone un sistema para aprovechar el calor residual en la cocina.</td>
+    </tr>
+<!-- Periodo 4 -->
+<table>
+    <tr><th colspan="4">PERIODO 4</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Termodinámica (segunda y tercera ley):</strong> Tercera ley de la termodinámica, máquinas térmicas, eficiencia térmica, motor de gasolina. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Valor de la paz, concepto de valores humanos, cultura de la paz y la educación para la paz. Plan vial. Cátedra de Tunja.</td>
+        <td>• Identificar la eficiencia térmica de una máquina. (plan lector)<br>• Reconocer los diferentes tipos de máquinas térmicas.<br>• Aplicar los conceptos aprendidos sobre la mecánica de fluidos a situaciones reales.<br>• Reconocer los cambios físicos que sufren los cuerpos al ser expuestos a variaciones en la temperatura.<br>• Analizar y explicar el comportamiento de los sistemas sometidos a los procesos termodinámicos.<br>• Reconocer los conceptos previos de los comités de emergencia.<br>• Conocer la importancia de un gran ser humano admirable que trabaja por el bienestar de todos.<br>• Como actor del tránsito se responsabiliza del respeto y promoción del ejercicio libre y seguro de la movilidad de los otros actores.<br>• Reconocer el papel de Tunja en la revolución de independencia.</td>
+        <td>• Comprende y analiza la tercera ley de la termodinámica. (plan lector)<br>• Resuelve y plantea problemas relacionados.<br>• Reconoce los conceptos previos de los comités de emergencia.<br>• Identifica la importancia de los valores humanos.<br>• Describe como la persona aplica los derechos y deberes para convivir en paz.<br>• Actuó de manera asertiva ante situaciones conflictivas en el tránsito.<br>• Reconozco que las actitudes egoístas y hábitos inadecuados tienen consecuencias negativas en la movilidad.<br>• Establece relación entre el papel de Tunja en la revolución de independencia con las de otras ciudades.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Interpreta diagramas de ciclo termodinámico.<br>• <strong>Argumentativa:</strong> Debate sobre el rendimiento de los motores reales.<br>• <strong>Propositiva:</strong> Propone mejoras para aumentar eficiencia energética en un motor casero.</td>
+    </tr>
+</table>
+
+<h2>GRADO NOVENO – ENERGÍA MECÁNICA Y MOVIMIENTO EN DOS DIMENSIONES</h2>
+
+<!-- Periodo 1 - NOVENO -->
+<table>
+    <tr><th colspan="4">PERIODO 1</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Movimiento circular uniforme y movimiento en dos dimensiones:</strong> Movimiento circular uniforme, mecánica celeste, rotación de sólidos, movimiento parabólico, lanzamiento de proyectiles. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Proyecto de vida. Plan vial. Cátedra de Tunja.</td>
+        <td>• Plantear las diferentes clases de movimiento. (plan lector)<br>• Relacionar entre sí las clases de movimiento por medio de la composición de fuerzas.<br>• Interpretar la definición de movimiento y las causas de la resistencia del aire y de la gravedad.<br>• Reconocer los conceptos previos de los comités de emergencia.<br>• Participa activamente en la defensa de los derechos humanos.<br>• Participa efectivamente en la defensa del valor de la paz y la convivencia.<br>• Como actor del tránsito se responsabiliza del respeto y promoción del ejercicio libre y seguro de la movilidad de los otros actores.<br>• Describir el papel de Tunja en la campaña libertadora.</td>
+        <td>• Demuestra hipótesis para la resolución de problemas específicos. (plan lector)<br>• Identifica y ejecuta las ecuaciones de movimiento para plantear la solución de problemas.<br>• Reconoce los conceptos previos de los comités de emergencia.<br>• Reconoce la importancia de los derechos humanos.<br>• Opina sobre el cumplimiento de los tratados y compromisos de la paz.<br>• Identifico la importancia de conocer procedimientos de atención de emergencias en la vía.<br>• Conozco las medidas por tomar para actuar con responsabilidad frente a un accidente.<br>• Analiza el papel de Tunja en la campaña libertadora.</td>
+        <td>• Consultarán contenidos relacionados.<br>• Elaborarán talleres individuales y grupales.<br>• Realizarán evaluaciones escritas de desempeño.<br>• <strong>Interpretativa:</strong> Analiza problemas de movimiento circular y parabólico.<br>• <strong>Argumentativa:</strong> Justifica la necesidad de la fuerza centrípeta.<br>• <strong>Propositiva:</strong> Construye un lanzador de proyectiles y mide alcances.</td>
+    </tr>
+</table>
+
+<!-- Periodo 2 - NOVENO -->
+<table>
+    <tr><th colspan="4">PERIODO 2</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Sonido y magnitudes vectoriales:</strong> Conceptos preliminares, propagación del sonido en diferentes medios, aplicación de las ondas sonoras. Vectores, relaciones trigonométricas, movimiento en el plano y cantidades escalares. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Valor de la paz, concepto de valores humanos, cultura de la paz y la educación para la paz. Plan vial. Cátedra de Tunja.</td>
+        <td>• Identificar los elementos del sonido. (plan lector)<br>• Reconocer el medio en el que el sonido viaja más rápido.<br>• Reconocer los conceptos previos de los comités de emergencia.<br>• Conocer la importancia de un gran ser humano admirable que trabaja por el bienestar de todos.<br>• Como actor del tránsito se responsabiliza del respeto y promoción del ejercicio libre y seguro de la movilidad de los otros actores.<br>• Comprender la consolidación de Tunja a nivel nacional en la época republicana.</td>
+        <td>• Comprende y analiza fenómenos del sonido. (plan lector)<br>• Resuelve y plantea problemas relacionados.<br>• Reconoce los conceptos previos de los comités de emergencia.<br>• Identifica la importancia de los valores humanos.<br>• Describe como la persona aplica los derechos y deberes para convivir en paz.<br>• Actuó de manera asertiva ante situaciones conflictivas en el tránsito.<br>• Reconozco que las actitudes egoístas y hábitos inadecuados tienen consecuencias negativas en la movilidad.<br>• Identifica en la época republicana la consolidación de Tunja a nivel nacional.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Analiza tablas de velocidad del sonido.<br>• <strong>Argumentativa:</strong> Justifica la importancia de los valores humanos para la paz.<br>• <strong>Propositiva:</strong> Diseña un dispositivo para reducir la contaminación auditiva.</td>
+    </tr>
+</table>
+
+<!-- Periodo 3 - NOVENO -->
+<table>
+    <tr><th colspan="4">PERIODO 3</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Trabajo, potencia y energía:</strong> Trabajo, potencia mecánica, energía y tipos de energía, principio de conservación de la energía, cantidad de movimiento o momento lineal. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Proyecto de vida. Plan vial. Cátedra de Tunja.</td>
+        <td>• Definir el concepto de conservación de la energía. (plan lector)<br>• Aplicar el sentido de predicción para resolver problemas.<br>• Interpretar el concepto de cantidad de movimiento basado en situaciones reales.<br>• Aplicar talleres prácticos sobre el plan de emergencia.<br>• Reconozco los resultados de una justicia social.<br>• Participo de forma integral en cada uno de los temas de paz.<br>• Demuestra habilidades y conocimientos suficientes sobre los cuales fundamentar la pericia para caminar ser pasajero o conducir un vehículo.<br>• Reconocer la importancia de los centros de información en el proceso de cultura a nivel departamental.</td>
+        <td>• Comprende situaciones problemáticas. (plan lector)<br>• Plantea solución de problemas usando las ecuaciones correspondientes.<br>• Aplica talleres prácticos sobre el plan de emergencia.<br>• Reconoce la importancia del poder judicial.<br>• Identifica emotivamente el propio proyecto de vida.<br>• Reconozco la incidencia que tienen las fuerzas mi seguridad y la de otros en cualquier medio y modo de transporte.<br>• Identifica el papel de los centros de información en el proceso de culturalización.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Interpreta diagramas de barras energéticas.<br>• <strong>Argumentativa:</strong> Justifica la conservación en sistemas ideales.<br>• <strong>Propositiva:</strong> Construye una montaña rusa de canicas con rizo.</td>
+    </tr>
+</table>
+
+<!-- Periodo 4 - NOVENO -->
+<table>
+    <tr><th colspan="4">PERIODO 4</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Energía y cantidad de movimiento:</strong> Trabajo, principio de conservación de la energía, cantidad de movimiento. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Proyecto de vida. Plan vial. Cátedra de Tunja.</td>
+        <td>• Definir el concepto de conservación de la energía. (plan lector)<br>• Aplicar el sentido de predicción para resolver problemas.<br>• Interpretar el concepto de cantidad de movimiento basado en situaciones reales.<br>• Identificar, claramente, los factores que se encuentran involucrados en el movimiento circular de un cuerpo.<br>• Identificar las características ondulatorias del sonido y su correcta aplicación en la física.<br>• Aplicar talleres prácticos sobre el plan de emergencia.<br>• Demuestra habilidades y conocimientos suficientes sobre los cuales fundamentar la pericia para caminar ser pasajero o conducir un vehículo.<br>• Identificar las características de la educación en la época republicana.</td>
+        <td>• Comprende situaciones problemáticas. (plan lector)<br>• Plantea solución de problemas usando las ecuaciones correspondientes.<br>• Aplica talleres prácticos sobre el plan de emergencia.<br>• Reconozco la incidencia que tienen las fuerzas mi seguridad y la de otros en cualquier medio y modo de transporte.<br>• Compara la educación en la época republicana con la actual en el contexto de aprendizaje.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Analiza situaciones de colisiones cotidianas.<br>• <strong>Argumentativa:</strong> Explica por qué en choques reales no se conserva la energía cinética.<br>• <strong>Propositiva:</strong> Diseña un dispositivo que reduzca el impulso en caídas (airbag casero).</td>
+    </tr>
+</table>
+
+
+<!-- ======================== GRADO DÉCIMO ======================== -->
+<h2>GRADO DÉCIMO – DINÁMICA, LEYES DE NEWTON Y FLUIDOS EN MOVIMIENTO</h2>
+
+<!-- Periodo 1 - DÉCIMO -->
+<table>
+    <tr><th colspan="4">PERIODO 1</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Movimiento y leyes de la dinámica:</strong> Magnitudes físicas, funciones y gráficas, movimiento rectilíneo uniforme, movimiento rectilíneo uniformemente variado, caída libre. Postulados de Newton, tipos de fuerza, plano inclinado. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Concepto de paz, frases de paz: conflicto y soluciones mesa por la paz. Plan vial. Cátedra de Tunja.</td>
+        <td>• Analizar el movimiento de cuerpos con trayectoria horizontal y vertical.<br>• Interpretar situaciones problemáticas en la caída libre y el MRU y MRUV. (plan lector)<br>• Establecer la relación entre la gráfica y las funciones de un movimiento.<br>• Minimizar los riesgos en la institución educativa.<br>• Promueve el respeto de las normas y la autoridad que regulan la convivencia pacífica en el tránsito.<br>• Analizar los tipos de fuerza que influyen en un cuerpo en movimiento y/o en reposo.<br>• Interpretar situaciones problemáticas de la dinámica. (plan lector)<br>• Establecer la relación entre fuerzas y por qué se producen.<br>• Analizar los distintos caminos para el alcance de la paz.<br>• Actuar de forma participativa en los casos que necesitan lograr la paz.<br>• Reconocer los hijos ilustres de Tunja más representativos a nivel nacional.</td>
+        <td>• Comprende problemas y plantea soluciones mediante la ejecución de ecuaciones.<br>• Identifica las posibles causas por las cuales se presenta una fuerza. (plan lector)<br>• Analizo críticamente las normas y leyes que regulan la movilidad y su impacto sobre la protección de todos en la vía.<br>• Atiendo la norma sin depender de una figura de autoridad para cumplirlas.<br>• Identifica los riesgos en la institución educativa.<br>• Opina sobre la forma afectiva de alcanzar la paz.<br>• Propone alternativas de solución para alcanzar la paz.<br>• Identifica el papel que desempeñaron los hijos ilustres de Tunja a nivel nacional y local.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Interpreta diagramas de fuerzas.<br>• <strong>Argumentativa:</strong> Sustenta la necesidad del cinturón de seguridad con base en la primera ley.<br>• <strong>Propositiva:</strong> Propone un experimento para medir µ estático usando un plano inclinado.</td>
+    </tr>
+</table>
+
+<!-- Periodo 2 - DÉCIMO -->
+<table>
+    <tr><th colspan="4">PERIODO 2</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Leyes de la dinámica (continuación):</strong> Postulados de Newton, tipos de fuerza, plano inclinado. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Concepto de paz, frases de paz: conflicto y soluciones mesa por la paz. Plan vial. Cátedra de Tunja.</td>
+        <td>• Analizar los tipos de fuerza que influyen en un cuerpo en movimiento y/o en reposo.<br>• Interpretar situaciones problemáticas de la dinámica. (plan lector)<br>• Establecer la relación entre fuerzas y por qué se producen.<br>• Minimizar los riesgos en la institución educativa.<br>• Analizar los distintos caminos para el alcance de la paz.<br>• Actuar de forma participativa en los casos que necesitan lograr la paz.<br>• Promueve el respeto de las normas y la autoridad que regulan la convivencia pacífica en el tránsito.<br>• Reconocer los hijos ilustres de Tunja más representativos a nivel nacional.</td>
+        <td>• Comprende problemas y plantea soluciones mediante la ejecución de ecuaciones.<br>• Identifica las posibles causas por las cuales se presenta una fuerza. (plan lector)<br>• Identifica los riesgos en la institución educativa.<br>• Opina sobre la forma afectiva de alcanzar la paz.<br>• Propone alternativas de solución para alcanzar la paz.<br>• Analizo críticamente las normas y leyes que regulan la movilidad y su impacto sobre la protección de todos en la vía.<br>• Atiendo la norma sin depender de una figura de autoridad para cumplirlas.<br>• Identifica el papel que desempeñaron los hijos ilustres de Tunja a nivel nacional y local.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Interpreta diagramas de cuerpo libre.<br>• <strong>Argumentativa:</strong> Argumenta la importancia de la tercera ley de Newton.<br>• <strong>Propositiva:</strong> Diseña un experimento para verificar la segunda ley de Newton.</td>
+    </tr>
+</table>
+
+<!-- Periodo 3 - DÉCIMO -->
+<table>
+    <tr><th colspan="4">PERIODO 3</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Trabajo, potencia y energía, cantidad de movimiento:</strong> Trabajo, potencia mecánica, energía y tipos de energía, principio de conservación de la energía, cantidad de movimiento o momento lineal. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Proyecto de vida. Plan vial. Cátedra de Tunja.</td>
+        <td>• Definir el concepto de conservación de la energía. (plan lector)<br>• Aplicar el sentido de predicción para resolver problemas.<br>• Interpretar el concepto de cantidad de movimiento basado en situaciones reales.<br>• Aplicar talleres prácticos sobre el plan de emergencia.<br>• Reconozco los resultados de una justicia social.<br>• Participo de forma integral en cada uno de los temas de paz.<br>• Demuestra habilidades y conocimientos suficientes sobre los cuales fundamentar la pericia para caminar ser pasajero o conducir un vehículo.<br>• Reconocer la importancia de los centros de información en el proceso de cultura a nivel departamental.</td>
+        <td>• Comprende situaciones problemáticas. (plan lector)<br>• Plantea solución de problemas usando las ecuaciones correspondientes.<br>• Aplica talleres prácticos sobre el plan de emergencia.<br>• Reconoce la importancia del poder judicial.<br>• Identifica emotivamente el propio proyecto de vida.<br>• Reconozco la incidencia que tienen las fuerzas mi seguridad y la de otros en cualquier medio y modo de transporte.<br>• Identifica el papel de los centros de información en el proceso de culturalización.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Analiza gráficos de energía vs tiempo.<br>• <strong>Argumentativa:</strong> Argumenta la importancia de la eficiencia energética.<br>• <strong>Propositiva:</strong> Propone un sistema para aprovechar energía potencial en la institución.</td>
+    </tr>
+</table>
+
+<!-- Periodo 4 - DÉCIMO -->
+<table>
+    <tr><th colspan="4">PERIODO 4</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Movimiento de rotación, movimiento en dos dimensiones, hidrodinámica:</strong> Movimiento circular, mecánica celeste, rotación de sólidos, movimiento parabólico. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Proyecto de vida. Plan vial. Cátedra de Tunja.</td>
+        <td>• Analiza el movimiento circular en la vida cotidiana.<br>• Reconoce la mecánica celeste para diferentes planetas.<br>• Establecer la relación entre la rotación de solidos.<br>• Conocer y comprender los fundamentos del movimiento.<br>• Reconocer que las fuerzas son las que producen cambios en los sistemas en movimiento.<br>• Identificar, con claridad, las transformaciones de energía que producen los cuerpos.<br>• Minimizar los riesgos en la institución educativa.</td>
+        <td>• Define en qué consiste el movimiento circular.<br>• Aplica los conocimientos en la resolución de problemas.<br>• Plantea hipótesis de situaciones reales. (plan lector)<br>• Identifica los riesgos en la institución educativa.<br>• Analizo críticamente las normas y leyes que regulan la movilidad y su impacto sobre la protección de todos en la vía.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Interpreta fenómenos de presión en fluidos en movimiento.<br>• <strong>Argumentativa:</strong> Explica cómo vuela un avión usando Bernoulli.<br>• <strong>Propositiva:</strong> Construye un atomizador casero que funcione con Bernoulli.</td>
+    </tr>
+</table>
+
+
+<!-- ======================== GRADO UNDÉCIMO (CORREGIDO - ESTRUCTURA OK) ======================== -->
+<h2>GRADO UNDÉCIMO – ELECTROMAGNETISMO, ONDAS ELECTROMAGNÉTICAS Y ÓPTICA</h2>
+
+<!-- Periodo 1 - UNDÉCIMO -->
+<table>
+    <tr><th colspan="4">PERIODO 1</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Termodinámica:</strong> Física térmica, energía en procesos termodinámicos, calorimetría, leyes de la termodinámica. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Proyecto de vida. Plan vial. Cátedra de Tunja.</td>
+        <td>• Definir el concepto de termodinámica y sus ecuaciones correspondientes.<br>• Interpretar cada una de las leyes de la termodinámica y sus aplicaciones. (plan lector)<br>• Reconocer los conceptos previos de los comités de emergencia.<br>• Como actor del tránsito se responsabiliza del respeto y promoción del ejercicio libre y seguro de la movilidad de los otros actores.<br>• Comprender la proyección de Tunja para el siglo XXI y el aporte que le ofrece.</td>
+        <td>• Analiza problemas de la termodinámica.<br>• Relaciona la termodinámica con el entorno que lo rodea. (plan lector)<br>• Reconoce los conceptos previos de los comités de emergencia.<br>• Identifico la importancia de conocer procedimientos de atención de emergencias en la vía.<br>• Conozco las medidas por tomar para actuar con responsabilidad frente a un accidente.<br>• Determina el aporte que da para la proyección de Tunja para el siglo XXI.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Interpreta diagramas de ciclo termodinámico.<br>• <strong>Argumentativa:</strong> Debate sobre el rendimiento de los motores reales.<br>• <strong>Propositiva:</strong> Propone mejoras para aumentar eficiencia energética.</td>
+    </tr>
+</table>
+
+<!-- Periodo 2 - UNDÉCIMO -->
+<table>
+    <tr><th colspan="4">PERIODO 2</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Mecánica ondulatoria:</strong> Movimiento armónico simple, movimiento ondulatorio, vibraciones y ondas, péndulo simple, energía en sistemas oscilantes, propagación de ondas, fenómenos ondulatorios. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Valores humanos: la familia, la comunidad, la sociedad, la nación. Plan vial. Cátedra de Tunja.</td>
+        <td>• Comprender el movimiento ondulatorio y cuál es su relación con el movimiento armónico simple. (plan lector)<br>• Relacionar la parte analítica con la experimental en la mecánica ondulatoria.<br>• Ejecuta fórmulas en la resolución de problemas de aplicación. (SENA)<br>• Desarrollar talleres del plan de emergencias.<br>• Reflexiona sobre la importancia de fortalecer la primera escuela o familia como centro de los derechos humanos.<br>• Analiza los indicadores que orientan efectivamente el ejercicio de los derechos humanos.<br>• Asume riesgos en la movilidad a partir de valorar su tolerancia al mismo y la capacidad de afrontarlo.<br>• Comprende las condiciones de organización del espacio público para el aprovechamiento y circulación eficiente.<br>• Describir el aporte de las investigaciones sobre la ciudad en el contexto de avance cultural, social y arquitectónico.</td>
+        <td>• Analiza y comprende el movimiento ondulatorio. (plan lector)<br>• Aplica los conceptos adquiridos en situaciones reales.<br>• Desarrolla talleres del plan de emergencias.<br>• Comprende que la comunidad necesita de una familia educada y fortalecida en derechos humanos.<br>• Identifica lo valioso de la riqueza cultural y natural de la nación.<br>• Reconozco que los seres humanos siempre seremos vulnerables ante los vehículos, por lo cual promuevo actividades prudentes en las vías.<br>• Identifico cuales son las principales características del espacio público y las redes viales de mi ciudad.<br>• Analizo situaciones en las vías en las cuales se identifican problemas de movilidad comportamientos inadecuados y conductas riesgosas de peatones, pasajeros y conductores.<br>• Identifica como el aporte de las investigaciones permiten el crecimiento de la ciudad.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Analiza gráficas de oscilación y extrae parámetros.<br>• <strong>Argumentativa:</strong> Justifica la utilidad del péndulo en relojes y sismógrafos.<br>• <strong>Propositiva:</strong> Construye un péndulo de Foucault didáctico y mide periodos.</td>
+    </tr>
+</table>
+
+<!-- Periodo 3 - UNDÉCIMO -->
+<table>
+    <tr><th colspan="4">PERIODO 3</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Electrostática y magnetismo:</strong> Electrostática, carga eléctrica, campo eléctrico y potencial eléctrico. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Proyecto de vida. Plan vial. Cátedra de Tunja.</td>
+        <td>• Definir el concepto de electromagnetismo por medio de experiencias de laboratorio y construcción de circuitos.<br>• Identificar las leyes del magnetismo. (plan lector)<br>• Resolver problemas de aplicación ejecutando adecuadamente las ecuaciones.<br>• Aplicar talleres prácticos sobre el plan de emergencia.<br>• Demuestra habilidades y conocimientos suficientes sobre los cuales fundamentar la pericia para caminar ser pasajero o conducir un vehículo.<br>• Identificar los lugares turísticos de Tunja como ejes de cultura para la región.</td>
+        <td>• Diferencia las leyes eléctricas de las magnéticas.<br>• Relacionar los conceptos de electricidad y magnetismo. (plan lector)<br>• Resuelve problemas aplicados al entorno del diario vivir usando las ecuaciones propuestas.<br>• Aplica talleres prácticos sobre el plan de emergencia.<br>• Reconoce la importancia del poder judicial.<br>• Identifica emotivamente el propio proyecto de vida.<br>• Reconozco la incidencia que tienen las fuerzas mi seguridad y la de otros en cualquier medio y modo de transporte.<br>• Formula estrategias de preservación y cuidado de los lugares turísticos de Tunja.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Interpreta mapas de campo eléctrico.<br>• <strong>Argumentativa:</strong> Compara fuerzas eléctrica y gravitacional.<br>• <strong>Propositiva:</strong> Diseña un electroscopio casero para detectar cargas.</td>
+    </tr>
+</table>
+
+<!-- Periodo 4 - UNDÉCIMO -->
+<table>
+    <tr><th colspan="4">PERIODO 4</th></tr>
+    <tr><th>ÁMBITO CONCEPTUAL</th><th>LOGROS</th><th>INDICADORES DE DESEMPEÑO</th><th>CRITERIOS DE EVALUACIÓN</th></tr>
+    <tr>
+        <td><strong>Electricidad y magnetismo, circuitos:</strong> Corriente eléctrica, circuitos eléctricos, leyes de Kirchhoff, magnetismo, introducción a leyes de Maxwell. Taller de aplicación, proyecto plan escolar para la gestión de riesgo. Plan vial. Cátedra de Tunja.</td>
+        <td>• Identifica, en su entorno, la correcta aplicación del magnetismo en los avances tecnológicos. (plan lector)<br>• Calcula correctamente la FEM y la dirección de corrientes inducidas.<br>• Relaciona la energía interna de los cuerpos con los incrementos en la temperatura.<br>• Identifica adecuadamente, fenómenos en los cuales se encuentra presente la energía de los sistemas oscilantes.<br>• Aplica la ley de Coulomb para calcular fuerzas eléctricas sobre partículas cargadas.<br>• Ejecuta fórmulas en la resolución de problemas de aplicación. (SENA)<br>• Desarrollar talleres del plan de emergencias.<br>• Asume riesgos en la movilidad a partir de valorar su tolerancia al mismo y la capacidad de afrontarlo.<br>• Comprende las condiciones de organización del espacio público para el aprovechamiento y circulación eficiente.<br>• Identificar los convenios y relaciones internacionales brindadas en las universidades de Tunja.</td>
+        <td>• Describe algunas características de artefactos que funcionan con energía eléctrica (plan lector)<br>• Aplica los conceptos adquiridos en situaciones reales.<br>• Desarrolla talleres del plan de emergencias.<br>• Identifico cuales son las principales características del espacio público y las redes viales de mi ciudad.<br>• Analizo situaciones en las vías en las cuales se identifican problemas de movilidad comportamientos inadecuados y conductas riesgosas de peatones, pasajeros y conductores.<br>• Reconoce los convenios y relaciones que brindan las universidades de Tunja a nivel internacional.</td>
+        <td>• Consultarán contenidos.<br>• Elaborarán talleres individuales.<br>• Realizarán evaluaciones escritas.<br>• <strong>Interpretativa:</strong> Interpreta esquemas de circuitos y lee planos.<br>• <strong>Argumentativa:</strong> Argumenta la importancia de los fusibles y disyuntores.<br>• <strong>Propositiva:</strong> Diseña un circuito para encender tres bombillos independientes con interruptores.</td>
+    </tr>
+</table>
+
+
+
+</body>
+</html>
